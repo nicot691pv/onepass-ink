@@ -1,0 +1,37 @@
+scroll,metric,comparison,mean_difference,ci95_low,ci95_high,windows_won,windows,per_sheet_or_page
+PHerc0841,corr,onepass_overlap0.5 minus reader_v3,+0.0191,+0.0117,+0.0264,16,18,+0.0285 +0.0239 +0.0011
+PHerc0841,corr,onepass_overlap0.5 minus reader_v4,+0.0821,+0.0594,+0.1049,18,18,+0.0872 +0.1056 +0.0431
+PHerc0841,corr,onepass_overlap0.5 minus reader_v5,+0.0204,+0.0056,+0.0352,13,18,+0.0188 +0.0381 -0.0025
+PHerc0841,corr,onepass_overlap0.5 minus first_recipe_overlap0.5,+0.0043,+0.0010,+0.0075,15,18,+0.0066 +0.0045 +0.0012
+PHerc0841,corr,onepass_overlap0.15 minus reader_v3,+0.0119,+0.0022,+0.0216,14,18,+0.0245 +0.0174 -0.0109
+PHerc0841,corr,onepass_overlap0.15 minus reader_v4,+0.0749,+0.0490,+0.1009,17,18,+0.0832 +0.0992 +0.0311
+PHerc0841,corr,onepass_overlap0.15 minus reader_v5,+0.0132,-0.0039,+0.0303,13,18,+0.0148 +0.0316 -0.0145
+PHerc0841,corr,onepass_overlap0.15 minus first_recipe_overlap0.5,-0.0029,-0.0092,+0.0033,7,18,+0.0025 -0.0020 -0.0108
+PHerc0841,corr,onepass_4rotations minus reader_v3,+0.0230,+0.0150,+0.0310,16,18,+0.0363 +0.0221 +0.0082
+PHerc0841,corr,onepass_4rotations minus reader_v4,+0.0860,+0.0645,+0.1076,18,18,+0.0950 +0.1039 +0.0502
+PHerc0841,corr,onepass_4rotations minus reader_v5,+0.0243,+0.0117,+0.0368,15,18,+0.0266 +0.0364 +0.0046
+PHerc0841,corr,onepass_4rotations minus first_recipe_overlap0.5,+0.0082,+0.0022,+0.0141,15,18,+0.0144 +0.0027 +0.0084
+PHerc0841,auc,onepass_overlap0.5 minus reader_v3,+0.0173,+0.0110,+0.0236,15,18,+0.0252 +0.0166 +0.0089
+PHerc0841,auc,onepass_overlap0.5 minus reader_v4,+0.0333,+0.0223,+0.0443,18,18,+0.0322 +0.0387 +0.0270
+PHerc0841,auc,onepass_overlap0.5 minus reader_v5,+0.0083,+0.0011,+0.0155,12,18,+0.0093 +0.0115 +0.0026
+PHerc0841,auc,onepass_overlap0.5 minus first_recipe_overlap0.5,+0.0005,-0.0014,+0.0024,10,18,+0.0024 +0.0006 -0.0019
+PHerc0841,auc,onepass_overlap0.15 minus reader_v3,+0.0132,+0.0066,+0.0197,15,18,+0.0217 +0.0133 +0.0027
+PHerc0841,auc,onepass_overlap0.15 minus reader_v4,+0.0292,+0.0171,+0.0412,17,18,+0.0288 +0.0354 +0.0208
+PHerc0841,auc,onepass_overlap0.15 minus reader_v5,+0.0042,-0.0041,+0.0125,11,18,+0.0059 +0.0082 -0.0036
+PHerc0841,auc,onepass_overlap0.15 minus first_recipe_overlap0.5,-0.0036,-0.0074,+0.0001,6,18,-0.0011 -0.0026 -0.0081
+PHerc0841,auc,onepass_4rotations minus reader_v3,+0.0198,+0.0125,+0.0271,17,18,+0.0299 +0.0160 +0.0131
+PHerc0841,auc,onepass_4rotations minus reader_v4,+0.0358,+0.0241,+0.0475,17,18,+0.0369 +0.0381 +0.0312
+PHerc0841,auc,onepass_4rotations minus reader_v5,+0.0108,+0.0043,+0.0174,14,18,+0.0141 +0.0109 +0.0068
+PHerc0841,auc,onepass_4rotations minus first_recipe_overlap0.5,+0.0030,-0.0003,+0.0063,12,18,+0.0071 +0.0000 +0.0024
+PHerc0846B,auc,onepass_overlap0.5 minus reader_v3,+0.0216,+0.0060,+0.0373,11,16,+0.0294 +0.0087
+PHerc0846B,auc,onepass_overlap0.5 minus reader_v4,+0.0138,-0.0007,+0.0284,12,16,+0.0069 +0.0255
+PHerc0846B,auc,onepass_overlap0.5 minus reader_v5,-0.0459,-0.0623,-0.0295,1,16,-0.0419 -0.0525
+PHerc0846B,auc,onepass_overlap0.5 minus first_recipe_overlap0.5,-0.0093,-0.0166,-0.0020,4,16,-0.0095 -0.0090
+PHerc0846B,auc,onepass_overlap0.15 minus reader_v3,+0.0225,+0.0039,+0.0411,12,16,+0.0319 +0.0070
+PHerc0846B,auc,onepass_overlap0.15 minus reader_v4,+0.0147,+0.0014,+0.0280,11,16,+0.0093 +0.0237
+PHerc0846B,auc,onepass_overlap0.15 minus reader_v5,-0.0450,-0.0626,-0.0274,1,16,-0.0394 -0.0543
+PHerc0846B,auc,onepass_overlap0.15 minus first_recipe_overlap0.5,-0.0084,-0.0166,-0.0003,5,16,-0.0071 -0.0107
+PHerc0846B,auc,onepass_4rotations minus reader_v3,+0.0272,+0.0111,+0.0433,15,16,+0.0336 +0.0165
+PHerc0846B,auc,onepass_4rotations minus reader_v4,+0.0194,+0.0054,+0.0334,14,16,+0.0111 +0.0332
+PHerc0846B,auc,onepass_4rotations minus reader_v5,-0.0403,-0.0560,-0.0246,1,16,-0.0376 -0.0448
+PHerc0846B,auc,onepass_4rotations minus first_recipe_overlap0.5,-0.0038,-0.0100,+0.0025,7,16,-0.0053 -0.0012

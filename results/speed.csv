@@ -1,0 +1,7 @@
+reading,s_per_cm2_round1,round2,round3,median,median_with_loading,gpu_memory_GiB
+"reader_v5, batch 6 (default; exceeds 6 GB)",48.29,49.48,49.79,49.48,49.68,6.7
+"reader_v5, batch 2",8.65,8.89,8.94,8.89,9.00,2.4
+"reader_v3, overlap 0.5, CPU normalisation",2.17,4.55,2.24,2.24,2.85,0.6
+"onepass, overlap 0.5, batch 1",1.33,2.35,1.32,1.33,1.57,0.8
+"onepass, overlap 0.15, batch 3",0.43,0.44,0.43,0.43,0.52,2.6
+"onepass, 4 rotations, overlap 0.5",5.46,9.01,5.40,5.46,5.54,0.8
