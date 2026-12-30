@@ -6,7 +6,7 @@ OnePass Ink is a checkpoint with the reader-v3 architecture. In a single pass it
 
 ## Use it
 
-Download `onepass-ink.pth` from the release page (272,902,597 bytes, SHA-256 `1864344266dcfbe1b36df1b0d2d9da60bb1bc4d410b72fbc8abdf4d75461ea5d`).
+Download `onepass-ink.pth` from the [release page](https://github.com/nicot691pv/onepass-ink/releases/latest) (272,902,597 bytes, SHA-256 `1864344266dcfbe1b36df1b0d2d9da60bb1bc4d410b72fbc8abdf4d75461ea5d`).
 
 **With the official command** of [villa](https://github.com/ScrollPrize/villa), once `vesuvius` and `vc-reader` are installed as its [README](https://github.com/ScrollPrize/villa/tree/main/vesuvius) explains:
 
