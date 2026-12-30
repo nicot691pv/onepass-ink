@@ -1,5 +1,7 @@
 # OnePass Ink
 
+*By Nicolas Trabet, December 2026. Code and weights under the MIT licence.*
+
 **A drop-in ink reader for flattened 9.4 µm surface volumes. More accurate than reader-v3 on two scrolls outside its training, and about 6 to 17 times faster than Reader V5 on a 6 GB laptop GPU. Reader V5 stays better on hand-traced letters, and we show by how much.**
 
 OnePass Ink is a checkpoint with the reader-v3 architecture. In a single pass it imitates a slow ensemble of three readers, each averaged over four rotations. It loads unchanged in the Vesuvius Challenge ink inference command.
